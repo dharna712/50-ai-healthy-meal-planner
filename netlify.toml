@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Send every page request to the React app (single-page app routing)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
