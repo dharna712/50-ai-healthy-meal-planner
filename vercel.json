@@ -1,0 +1,9 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/.netlify/functions/:name", "destination": "/api/:name" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
