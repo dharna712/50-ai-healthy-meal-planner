@@ -7,7 +7,7 @@ import { dayTotals, SLOT_LABELS } from '../../netlify/lib/planSchema';
 import { computeTargets } from '../lib/nutrition';
 import MealImage from '../components/MealImage';
 import MealDetail from '../components/MealDetail';
-import DemoBanner, { SourceBadge } from '../components/DemoBanner';
+import { SourceBadge } from '../components/DemoBanner';
 import { ProgressRing, MacroBar, WeekBars } from '../components/Charts';
 import { useToast } from '../components/Toast';
 
@@ -119,7 +119,6 @@ export default function PlanDashboard() {
         </div>
       </div>
 
-      {plan.source === 'demo' && <div className="mt-6"><DemoBanner /></div>}
 
       {/* Week calendar */}
       <div className="no-print mt-8 flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Days of the week">
